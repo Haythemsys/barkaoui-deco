@@ -3,7 +3,7 @@ import GalleryGrid from '@/components/ui/GalleryGrid'
 
 export const metadata = {
   title: 'معرض الأعمال — Portfolio | Barkaoui Déco',
-  description: '36 صورة من إنجازات زياد البركاوي في الدهان والديكور — دهان، بلاكو، جبس، حدادة، بريكولاج',
+  description: '+82 صورة حقيقية من إنجازات زياد البركاوي — دهان، بلاكو، جبس، حدادة، بريكولاج. فلترة ذكية بالخدمة والغرفة.',
 }
 
 export default function PortfolioPage() {
@@ -15,8 +15,8 @@ export default function PortfolioPage() {
             badge="معرض الأعمال — Portfolio"
             titleAr="كل الإنجازات"
             titleFr="Toutes nos réalisations"
-            subAr="36 إنجاز حقيقي — صنّف حسب الخدمة أو تصفّح الكل"
-            subFr="Filtrez par spécialité ou parcourez l'ensemble de nos réalisations"
+            subAr="+82 إنجاز حقيقي — فلتر بنوع الخدمة ثم بنوع الغرفة"
+            subFr="Filtrez par spécialité puis par type d'espace"
           />
           <GalleryGrid />
         </div>

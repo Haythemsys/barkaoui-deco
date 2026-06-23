@@ -4,9 +4,9 @@ import { CATEGORIES, STATS, BRANDS, CONTACT, GALLERY } from '@/lib/data'
 import GalleryGrid from '@/components/ui/GalleryGrid'
 import SectionHeader from '@/components/ui/SectionHeader'
 
-// Hero background — best exterior shot
-const HERO_BG = '/images/Messenger_creation_049ADC22-90CF-4B9D-AF51-570E3AC64234.jpeg'
-const HERO_SECONDARY = '/images/Messenger_creation_3B86C9CE-27B7-49E9-8EB2-7CE86F682463.jpeg'
+// Hero background — villa exterior at dusk
+const HERO_BG = '/images/file_0000000054807243907f17d8efce26cd.png'
+const HERO_SECONDARY = '/images/file_00000000164872439c97b8cca19a2bc9.png'
 
 export default function HomePage() {
   const featured = GALLERY.filter(i => i.featured).slice(0, 6)
@@ -117,7 +117,7 @@ export default function HomePage() {
             <div className="grid grid-cols-2 gap-3 h-[420px] lg:h-[500px]">
               <div className="row-span-2 cinematic rounded-xl2 overflow-hidden">
                 <Image
-                  src="/images/Messenger_creation_B523308D-0B34-4E8A-86D9-82FF3E033EFC.jpeg"
+                  src="/images/file_000000003a7872438020cde2914cc205.png"
                   alt="زياد البركاوي — فيلا"
                   fill className="object-cover"
                   sizes="(max-width:1024px) 50vw, 25vw"

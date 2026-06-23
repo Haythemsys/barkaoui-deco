@@ -29,7 +29,7 @@ export default async function CategoryPage({ params }: Props) {
           </div>
 
           <SectionHeader
-            badge={`${cat.icon} ${cat.fr}`}
+            badge={cat.fr}
             titleAr={cat.ar}
             titleFr={cat.fr}
             subAr={cat.descAr}
@@ -44,7 +44,7 @@ export default async function CategoryPage({ params }: Props) {
             <div className="flex flex-wrap justify-center gap-3">
               {CATEGORIES.filter(c => c.key !== cat.key).map(c => (
                 <Link key={c.key} href={`/portfolio/${c.key}`} className="btn btn-outline text-sm">
-                  {c.icon} {c.ar}
+                  {c.ar}
                 </Link>
               ))}
             </div>

@@ -1,5 +1,6 @@
 'use client'
 import Link from 'next/link'
+import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { useState, useEffect } from 'react'
 import { cn } from '@/lib/cn'
@@ -38,13 +39,22 @@ export default function Nav() {
         )}
       >
         {/* Logo */}
-        <Link href="/" className="flex flex-col leading-none group">
-          <span className="text-[1.25rem] font-black text-olive-bright tracking-tight">
-            Barkaoui <span className="text-gold">Déco</span>
-          </span>
-          <span className="text-[0.62rem] text-text-muted tracking-[0.12em] font-body">
-            زياد البركاوي · منوبة، تونس
-          </span>
+        <Link href="/" className="flex items-center gap-2.5 group">
+          <Image
+            src="/logo.png"
+            alt="Barkaoui Déco"
+            width={42}
+            height={42}
+            className="object-contain"
+          />
+          <div className="flex flex-col leading-none">
+            <span className="text-[1.1rem] font-black text-olive-bright tracking-tight">
+              Barkaoui <span className="text-gold">Déco</span>
+            </span>
+            <span className="text-[0.6rem] text-text-muted tracking-[0.1em] font-body">
+              زياد البركاوي · منوبة، تونس
+            </span>
+          </div>
         </Link>
 
         {/* Desktop links */}

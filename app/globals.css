@@ -235,7 +235,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-arabic); font-weight: 800; line
   font-family: var(--font-arabic);
   font-size: 0.82rem;
   font-weight: 600;
-  padding: 0.45rem 1.2rem;
+  padding: 0.5rem 1.3rem;
   border-radius: 50px;
   border: 1.5px solid rgba(255,255,255,0.1);
   color: var(--text-muted);
@@ -247,6 +247,25 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-arabic); font-weight: 800; line
   background: var(--olive-bright);
   color: var(--bg-void);
   border-color: var(--olive-bright);
+}
+
+/* Small room-type filter chips */
+.filter-btn-sm {
+  font-family: var(--font-arabic);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.3rem 0.85rem;
+  border-radius: 50px;
+  border: 1px solid rgba(163,184,71,0.2);
+  color: var(--text-ghost);
+  background: transparent;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.filter-btn-sm:hover, .filter-btn-sm.active {
+  background: rgba(163,184,71,0.15);
+  color: var(--olive-bright);
+  border-color: var(--olive-border);
 }
 
 /* ─── Gallery masonry grid ───────────────────────────────────────── */
